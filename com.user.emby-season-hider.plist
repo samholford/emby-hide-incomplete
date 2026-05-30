@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.user.emby-season-hider</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <!-- Replace with your python3 path (run: which python3) -->
+    <string>/usr/bin/python3</string>
+    <!-- Replace with the full path to hide_incomplete_seasons.py -->
+    <string>/path/to/emby-hide-incomplete/hide_incomplete_seasons.py</string>
+  </array>
+
+  <!-- Run every 6 hours: 00:00, 06:00, 12:00, 18:00 -->
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>0</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>6</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>18</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+
+  <key>StandardOutPath</key>
+  <string>/tmp/emby-season-hider.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/tmp/emby-season-hider.err</string>
+
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>
